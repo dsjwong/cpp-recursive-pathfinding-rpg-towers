@@ -41,3 +41,17 @@ bool findPath(grid, row, col, visited):
     unmark (row, col)   // backtrack
     return false
 ```
+
+## Building
+
+Requires a C++17-compatible compiler (GCC 9+ or Clang 10+).
+
+```bash
+# Compile
+g++ -std=c++17 -O2 -Wall -o main main.cpp
+
+# Or with CMake (if CMakeLists.txt is present)
+cmake -B build && cmake --build build
+```
+
+No external libraries required — standard library only.
